@@ -1,0 +1,7 @@
+.idea/
+target/
+*.iml
+*.class
+*.log
+shared-folder/output/*
+!shared-folder/output/.gitkeep

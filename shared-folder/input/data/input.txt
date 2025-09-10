@@ -1,0 +1,5 @@
+Hadoop makes big data processing simple and powerful.
+Hadoop is an open source framework that allows distributed processing of large datasets.
+MapReduce is the programming model used in Hadoop for scalable computation.
+Big data applications rely on Hadoop for speed and reliability.
+Hello world, this is a simple test of Hadoop MapReduce word count.
